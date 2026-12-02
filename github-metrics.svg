@@ -1337,7 +1337,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>yesid-dev/transit</span>
-                                        <span>starred 4 hours ago</span>
+                                        <span>starred 5 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Public dashboard for bus and metro service in Montréal and Ottawa: a Python GTFS and GTFS-Realtime pipeline, PostgreSQL, versioned JSON snapshots and a SvelteKit app on Cloudflare.</div>
@@ -1390,7 +1390,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>gchq/CyberChef</span>
-                                        <span>starred 1 day ago</span>
+                                        <span>starred 2 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">The Cyber Swiss Army Knife - a web app for encryption, encoding, compression and data analysis</div>
@@ -1546,7 +1546,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 2 Dec 2026, 14:02:12 (timezone America/Toronto) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 2 Dec 2026, 15:02:13 (timezone America/Toronto) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
