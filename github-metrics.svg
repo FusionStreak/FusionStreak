@@ -1313,7 +1313,7 @@
                                         <span>starred 2 days ago</span>
                                     </div>
                                 </div>
-                                <div class="field description">Public dashboard for bus and metro service in Montréal and Ottawa: a Python GTFS and GTFS-Realtime pipeline, PostgreSQL, versioned JSON snapshots and a SvelteKit app on Cloudflare.</div>
+                                <div class="field description">Free live map and reliability record for buses in Montréal, Ottawa and Gatineau: Python GTFS-RT capture, daily Parquet on R2, read-only DuckDB and a SvelteKit app on Cloudflare.</div>
                                 <div class="field infos">
                                     <div class="language">
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -1519,7 +1519,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 4 Dec 2026, 13:01:38 (timezone America/Toronto) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 4 Dec 2026, 14:01:45 (timezone America/Toronto) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
