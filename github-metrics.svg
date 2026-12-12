@@ -219,14 +219,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="191.19095715039887" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="191.19095715039887" y="0" width="133.01596961520414" height="8" fill="#dea584"/>
-                    <rect mask="url(#languages-bar)" x="324.20692676560304" y="0" width="40.66409916119193" height="8" fill="#ff3e00"/>
-                    <rect mask="url(#languages-bar)" x="364.87102592679497" y="0" width="35.262512464805255" height="8" fill="#f34b7d"/>
-                    <rect mask="url(#languages-bar)" x="400.13353839160015" y="0" width="19.902646204833413" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="420.0361845964336" y="0" width="14.303327369779446" height="8" fill="#701516"/>
-                    <rect mask="url(#languages-bar)" x="434.339511966213" y="0" width="12.980334936649461" height="8" fill="#663399"/>
-                    <rect mask="url(#languages-bar)" x="447.3198469028625" y="0" width="12.680153097137495" height="8" fill="#4F5D95"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="191.15029970474112" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="191.15029970474112" y="0" width="133.0360883191693" height="8" fill="#dea584"/>
+                    <rect mask="url(#languages-bar)" x="324.1863880239104" y="0" width="40.670249617978435" height="8" fill="#ff3e00"/>
+                    <rect mask="url(#languages-bar)" x="364.8566376418888" y="0" width="35.267845930038035" height="8" fill="#f34b7d"/>
+                    <rect mask="url(#languages-bar)" x="400.1244835719269" y="0" width="19.905656485841597" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="420.03014005776845" y="0" width="14.305490752190607" height="8" fill="#701516"/>
+                    <rect mask="url(#languages-bar)" x="434.33563080995907" y="0" width="12.98229821607158" height="8" fill="#663399"/>
+                    <rect mask="url(#languages-bar)" x="447.3179290260307" y="0" width="12.682070973969367" height="8" fill="#4F5D95"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -1321,7 +1321,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>yesid-dev/transit</span>
-                                        <span>starred 9 days ago</span>
+                                        <span>starred 10 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Free live map and reliability record for buses in 35+ Canadian cities: Python GTFS-RT capture, daily Parquet on R2, read-only DuckDB and a SvelteKit app on Cloudflare.</div>
@@ -1530,7 +1530,7 @@
             </section>
             <footer>
                 <span>These metrics do not include all private contributions</span>
-                <span>Last updated 12 Dec 2026, 10:01:30 (timezone America/Toronto) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 12 Dec 2026, 11:01:46 (timezone America/Toronto) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
